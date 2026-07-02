@@ -101,6 +101,14 @@ API 中转给你一个接口地址，你用代码调用。适合开发者把 GPT
 > ⚠️ 本文不是 OpenAI 官方内容。文中提及的平台均为第三方服务，与 OpenAI 无官方授权关系。使用前建议自行评估。
 
 ---
+---
+
+## 长期更新版
+
+这篇内容后续会继续整理到网站教程中，方便统一查看：
+
+- ChatGPT 中文教程站：https://www.chinachatgpt.com/
+- 相关主题：ChatGPT 中文版、Codex、API 中转、AI 工具教程
 
 **按需求选入口：**普通使用 → [ZEOGPT](https://www.zeogpt.com/register?ref=Ac3KbS3F) · 官方订阅协助 → [GPTBuy](https://gptbuys.com/?ref=LIJUN) · 开发者 API → [ZeoAPI](https://www.zeoapi.com/register?aff=FM4J)
 三类入口对应三类需求：普通使用选 ZEOGPT，官方订阅协助选 GPTBuy，开发调用选 ZeoAPI。
