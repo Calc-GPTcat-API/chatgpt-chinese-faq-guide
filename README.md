@@ -4,6 +4,8 @@
 
 搜"ChatGPT"会冒出一堆词：镜像站、中文版、官网、Plus、API。到底哪个是哪个？这篇用最短的篇幅把概念理清楚。
 
+- [2026-07-03｜Codex 到底怎么用？国内访问常见疑问一次说清](posts/20260703-codex-domestic-access-faq.md)
+
 > 🌟 **我们整理的第三方入口（可作为参考）：**
 >
 > • [ZEOGPT](https://www.zeogpt.com/register?ref=Ac3KbS3F) — 普通使用：聊天、写作、代码辅助、Codex 类体验
